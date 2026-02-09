@@ -38,7 +38,7 @@ export default function App() {
       {yesPressed ? (
         <>
         <img src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif" />
-        <div className="text-4xl font-bold my-4">YES!!! Love you so much !!! 😎❤️🍌💦</div>
+        <div className="text-4xl font-bold my-4">YES!!! Love you so much !!! See you soon... 😎❤️🍌💦</div>
         </>
       ) : (
         <>
@@ -54,7 +54,7 @@ export default function App() {
             </button>
             <button
               onClick={handleNoClick}
-              className=" bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded"
+              className="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded"
             >
               {noCount === 0 ? "No" : getNoButtonText()}
             </button>
@@ -64,3 +64,4 @@ export default function App() {
     </div>
   );
 }
+
