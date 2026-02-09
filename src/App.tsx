@@ -38,7 +38,7 @@ export default function App() {
       {yesPressed ? (
         <>
         <img src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif" />
-        <div className="text-4xl font-bold my-4">YES!!! Love you so much !!! See you soon... 😎❤️🍌💦</div>
+        <div className="text-4xl font-bold my-4">YES!!! I love you so much !!! See you soon... 😎❤️🍌💦</div>
         </>
       ) : (
         <>
