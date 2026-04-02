@@ -15,8 +15,6 @@ export default function App() {
       "No",
       "Are you sure?",
       "Really sure?",
-      "With a Yifang bbt ?",
-      "And a matcha ?!",
       "Think about last night!",
       "Last chance!",
       "Surely not?",
@@ -38,12 +36,12 @@ export default function App() {
       {yesPressed ? (
         <>
         <img src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif" />
-        <div className="text-4xl font-bold my-4">YES!!! I love you so much !!! See you soon... 😎❤️🍌💦</div>
+        <div className="text-4xl font-bold my-4">YES!!! I love you so much !!! See you soon... 😎</div>
         </>
       ) : (
         <>
           <img className="h-50" src="https://media.tenor.com/KDqnVi_7tZoAAAAj/panda-love.gif" />
-          <h1 className="text-4xl my-4">Océane my love, Will you be my Valentine? 😏💕</h1>
+          <h1 className="text-4xl my-4">My love, Will you be my Valentine? 😏💕</h1>
           <div>
             <button
               className={`bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded mr-4`}
